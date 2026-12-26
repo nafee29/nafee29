@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.svg">
-    <img src="assets/banner.svg" width="100%" alt="Nafay Anjum. Full-stack web apps, machine learning and systems programming.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.png">
+    <img src="assets/banner.gif" width="100%" alt="Nafay Anjum. A search box looks up web apps, machine learning and systems programming, and the matching skills light up.">
   </picture>
 </p>
 
